@@ -1,0 +1,26 @@
+.travel-container {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+.travel-container select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 10px;
+  border: 1px solid #cbd5e1;
+}
+
+.travel-container label {
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .travel-container {
+    width: 90%;
+  }
+}

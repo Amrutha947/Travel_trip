@@ -1,0 +1,102 @@
+.date-selection-container {
+  background: #ffffff;
+  width: 100%;
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 24px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  font-family: Roboto, Arial, sans-serif;
+}
+
+/* Heading */
+.date-heading {
+  color: #1e293b;
+  margin-bottom: 5px;
+}
+
+.date-subtext {
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+/* Label container */
+.date-field {
+  margin-bottom: 16px;
+}
+
+.date-label {
+  display: block;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 6px;
+}
+
+/* Input field */
+.date-input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  outline: none;
+  font-size: 14px;
+  background: #f8fafc;
+}
+
+.date-input:focus {
+  border: 1px solid #2563eb;
+  background: #ffffff;
+}
+
+/* Error message */
+.error-text {
+  color: #ef4444;
+  font-size: 14px;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+/* Button container */
+.date-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  gap: 10px;
+}
+
+/* Buttons */
+.prev-btn {
+  background: #94a3b8;
+  color: #ffffff;
+  flex: 1;
+}
+
+.next-btn {
+  background: #2563eb;
+  color: #ffffff;
+  flex: 1;
+}
+
+/* Hover effect */
+.prev-btn:hover,
+.next-btn:hover {
+  opacity: 0.9;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .date-selection-container {
+    width: 90%;
+    padding: 18px;
+  }
+
+  .date-buttons {
+    flex-direction: column;
+  }
+
+  .prev-btn,
+  .next-btn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,131 @@
+.guests-container {
+  background: #ffffff;
+  width: 100%;
+  max-width: 550px;
+  margin: 20px auto;
+  padding: 24px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  font-family: Roboto, Arial, sans-serif;
+}
+
+/* Labels & headings */
+.guests-label {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.guests-heading {
+  color: #1e293b;
+  margin: 0;
+}
+
+.guests-description {
+  color: #64748b;
+  margin-bottom: 18px;
+}
+
+/* Guest card */
+.guest-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 14px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Text section */
+.guest-title {
+  font-weight: 600;
+  color: #334155;
+  margin: 0;
+}
+
+.guest-age {
+  font-size: 12px;
+  color: #64748b;
+  margin: 4px 0 0;
+}
+
+/* Counter */
+.counter-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Buttons (+ -) */
+.count-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.count-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Count text */
+.count-text {
+  font-size: 16px;
+  font-weight: bold;
+  color: #1e293b;
+  min-width: 20px;
+  text-align: center;
+}
+
+/* Bottom buttons */
+.buttons-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  gap: 10px;
+}
+
+/* Navigation buttons */
+.prev-btn {
+  background: #94a3b8;
+  color: white;
+  flex: 1;
+}
+
+.next-btn {
+  background: #2563eb;
+  color: white;
+  flex: 1;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .guests-container {
+    width: 90%;
+    padding: 18px;
+  }
+
+  .guest-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .buttons-container {
+    flex-direction: column;
+  }
+
+  .prev-btn,
+  .next-btn {
+    width: 100%;
+  }
+}

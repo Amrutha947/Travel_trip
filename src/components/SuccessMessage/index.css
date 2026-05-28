@@ -1,0 +1,27 @@
+.success-container {
+  text-align: center;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+.success-container img {
+  width: 120px;
+}
+
+.success-container h1 {
+  color: #2563eb;
+}
+
+.success-container p {
+  color: #475569;
+}
+
+@media (max-width: 768px) {
+  .success-container {
+    width: 90%;
+  }
+}

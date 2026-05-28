@@ -1,0 +1,19 @@
+.confirmation-container {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+.confirmation-container p {
+  color: #334155;
+  margin: 6px 0;
+}
+
+@media (max-width: 768px) {
+  .confirmation-container {
+    width: 90%;
+  }
+}

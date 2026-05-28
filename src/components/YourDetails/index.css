@@ -1,0 +1,112 @@
+/* Main Form Container */
+form {
+  width: 90%;
+  max-width: 500px;
+  margin: auto;
+  background-color: #ffffff;
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+
+  /* THIS MAKES INPUTS LINE BY LINE */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Heading */
+form h1 {
+  text-align: center;
+  color: #eb2525;
+  font-size: 34px;
+  margin-bottom: 10px;
+  font-family: 'Roboto';
+}
+
+/* Description */
+form p {
+  text-align: center;
+  color: #64748b;
+  font-size: 16px;
+  margin-bottom: 25px;
+  font-family: 'Roboto';
+}
+
+/* Labels */
+form label {
+  font-size: 16px;
+  color: #3b1e1e;
+  margin-bottom: 8px;
+  margin-top: 15px;
+  font-weight: 600;
+  font-family: 'Roboto';
+}
+
+/* Inputs */
+form input {
+  width: 100%;
+  height: 45px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding-left: 15px;
+  font-size: 15px;
+  outline: none;
+  background-color: #f8fafc;
+  transition: 0.3s;
+  box-sizing: border-box;
+}
+
+/* Input Focus Effect */
+form input:focus {
+  border-color: #2563eb;
+  background-color: #ffffff;
+  box-shadow: 0 0 6px rgba(37, 99, 235, 0.3);
+}
+
+/* Button */
+form button {
+  width: 100%;
+  height: 45px;
+  margin-top: 30px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(to right, #2563eb, #3b82f6);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Button Hover */
+form button:hover {
+  transform: scale(1.02);
+  background: linear-gradient(to right, #1d4ed8, #2563eb);
+}
+
+/* Error Message */
+form p:last-child {
+  color: red;
+  font-size: 14px;
+  margin-top: 15px;
+  text-align: center;
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 768px) {
+  form {
+    width: 95%;
+    padding: 25px;
+  }
+
+  form h1 {
+    font-size: 28px;
+  }
+
+  form input {
+    height: 42px;
+  }
+
+  form button {
+    height: 42px;
+  }
+}

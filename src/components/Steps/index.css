@@ -1,0 +1,23 @@
+.steps-list {
+  list-style-type: none;
+  display: flex;
+  padding-left: 0;
+}
+
+.step-item {
+  margin-right: 20px;
+  text-align: center;
+}
+
+.success-img {
+  width: 25px;
+}
+
+.active-step {
+  color: #2563eb;
+  font-weight: bold;
+}
+
+.inactive-step {
+  color: #64748b;
+}
